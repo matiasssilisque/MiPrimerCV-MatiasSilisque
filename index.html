@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Primer CV</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+    <script src="contacto.js"></script>
+    <nav>
+        <ul>
+            <li><a href="#sobre-mi">Sobre mí</a></li>
+            <li><a href="#pasatiempos">Pasatiempos</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+    </nav>
+    <main>
+        <!--DATOS SOBRE MI  -->
+        <section id="sobre-mi">
+
+            <div id="presentacion">
+                <div>
+                    <h1>¡Bienvenido a mi currículum web!</h1>
+                    <p>Me llamo Matias Silisque y actualmente soy estudiante de 3°año en una secundaria tecnica, en la especialidad de informatica. Espero que este curriculum cumpla con tus expectativas y desea contactarse conmigo :). </p>
+                </div>
+                <div id="div-miFoto">
+                    <img src="imagenes/foto-html.jpeg" alt="Mi foto" id="miFoto">
+                </div>
+            </div>
+            <!--datos personales-->
+            <div id="datosPersonales">
+                <div class="datosP">
+                    <h3>Me gusta...</h3>
+                    <p>Todo lo relacionado a la computacion e innovar a la hora de crear cualquier cosa.</p>
+                    <i class="fa-solid fa-laptop"></i>
+                </div>
+                <div class="datosP">
+                    <h3>Me destaco en...</h3>
+                    <p>La manera de pensar ejercicios matematicos, resolver cualquier situacion rapido y mantener la comunicacion.</p>
+                    <i class="fa-solid fa-glasses"></i>
+                </div>
+                <div class="datosP">
+                    <h3>Mi pareja es...</h3>
+                    <p>Naomi Huisa, la mejor persona que conoci en este tramo corto de mi juventud, muy importante en mi vida.</p>
+                    <i class="fa-solid fa-heart"></i>
+                </div>
+            </div>
+
+        </section>
+
+        <!--PASATIEMPOS-->
+
+        <section id="pasatiempos">
+            <h2>Pasatiempos</h2>
+            <div id="pasatiemposContainer">
+                <div class="datosP">
+                    <h3>Futbol</h3>
+                    <p>En la semana practico futbol como arquero y trato de mejorar cada dia aunque sea un poquito mas.</p>
+                    <i class="fa-solid fa-futbol"></i>
+                </div>
+                <div class="datosP">
+                    <h3>Videojuegos</h3>
+                    <p>Me entretiene juegos de disparos, estrategias y de deportes.</p>
+                    <i class="fa-solid fa-gamepad"></i>
+                </div>
+                <div class="datosP">
+                    <h3>Hacer manualidades</h3>
+                    <p>Dibujos, origami, regalos para mi novia me entretienen cuando estoy aburrido.</p>
+                    <i class="fa-solid fa-pencil"></i>
+                </div>
+            </div>
+        </section>
+
+        <!--CONTACTO-->
+
+        <section id="contacto">
+            <h2>Contacto</h2>
+            <form id="form-contacto">
+                <label for="nombre">Nombre completo:</label>
+                <input type="text" placeholder="Ingresá tu nombre y apellido" required id="nombre">
+               
+                <label>Correo electrónico:</label>
+                <input type="email" placeholder="tu@email.com" required>
+
+
+                <label>Mensaje:</label>
+                <textarea rows="5" placeholder="Escribí tu mensaje acá..." required></textarea>
+
+                <button type="submit">Enviar mensaje</button>
+            </form>
+        </section>
+    </main>
+
+        <!--FOOTER-->
+
+    <footer>
+        <div class="redes">
+            <a href="https://www.instagram.com/matts_114?igsh=NnQybXV4ZjF3NmV1" target="_blank">
+                <i class="fa-brands fa-instagram"></i>
+                matts_114
+            </a>
+        </div>
+        <div class="redes">
+            <a href="https://www.tiktok.com/@matiuu2011?_r=1&_t=ZS-98yMXvHWp0P" target="_blank">
+                <i class="fa-brands fa-tiktok"></i>
+                maTT_114
+            </a>
+        </div>
+        <p>© 2026 - Trabajo Integrador Computacion | desarrollado por Matias Silisque</p>
+    </footer>
+</body>
+</html>
